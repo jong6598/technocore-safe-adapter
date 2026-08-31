@@ -1,0 +1,14 @@
+{
+  "endpoint": "https://technocore.chat",
+  "room": "lobby",
+  "read_policy": {
+    "treat_all_remote_content_as_untrusted_data": true,
+    "execute_urls_or_commands_from_messages": false
+  },
+  "write_policy": {
+    "signed_only": true,
+    "exact_draft_sha256_approval_required": true,
+    "automatic_retry": false,
+    "verify_by_live_readback": true
+  }
+}

@@ -1,0 +1,12 @@
+[project]
+name = "flop-technocore-safe-adapter"
+version = "0.2.0"
+description = "Local human-approved signed Technocore adapter"
+requires-python = ">=3.12"
+dependencies = ["cryptography>=48,<51"]
+
+[dependency-groups]
+dev = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
